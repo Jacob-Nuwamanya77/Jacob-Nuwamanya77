@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**Jacob-Nuwamanya77/Jacob-Nuwamanya77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jacob Nuwamanya
 
-Here are some ideas to get you started:
+I build TreeCustodian, an open-source static security tool for npm that
+checks packages before they are installed. I developed it as part of my
+Master's in Information Technology at ISBAT University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My code and issues live on GitLab.
+
+- TreeCustodian: https://gitlab.com/treecustodian/treecustodian
+- GitLab: https://gitlab.com/nuwamanyajacob
+- LinkedIn: https://www.linkedin.com/in/jacob-nuwamanya-b86846207
+
+I use GitHub mainly to take part in npm RFC discussions.
